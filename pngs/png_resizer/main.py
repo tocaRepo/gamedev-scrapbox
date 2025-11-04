@@ -43,6 +43,6 @@ def resize_png_folder(folder_path, target_height):
 
 if __name__ == "__main__":
     # Absolute path to the folder containing PNGs
-    ABSOLUTE_PATH = "C:\ABSOLUTE_PATH"
+    ABSOLUTE_PATH = "globalpath"
     TARGET_HEIGHT = 64  # Set your desired height here
     resize_png_folder(ABSOLUTE_PATH, TARGET_HEIGHT)
