@@ -43,6 +43,7 @@ def resize_png_folder(folder_path, target_height):
 
 if __name__ == "__main__":
     # Absolute path to the folder containing PNGs
-    ABSOLUTE_PATH = "globalpath"
-    TARGET_HEIGHT = 64  # Set your desired height here
+    ABSOLUTE_PATH = r"target"
+    # Set your desired height here  64 for character and jump is 64, fly is 84, stunned is 54
+    TARGET_HEIGHT = 128
     resize_png_folder(ABSOLUTE_PATH, TARGET_HEIGHT)

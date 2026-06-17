@@ -46,8 +46,8 @@ def create_tileset(folder_path, tiles_per_row=None, padding=2):
 
 
 if __name__ == "__main__":
-    ABSOLUTE_PATH = r"globalpath"
+    ABSOLUTE_PATH = r"target\resized"
     TILES_PER_ROW = None  # Optional, force number of tiles per row
-    PADDING = 2  # pixels between tiles
+    PADDING = 3  # pixels between tiles
 
     create_tileset(ABSOLUTE_PATH, TILES_PER_ROW, PADDING)

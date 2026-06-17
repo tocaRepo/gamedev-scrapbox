@@ -31,6 +31,7 @@ def rename_png_folder(folder_path, prefix):
 
 if __name__ == "__main__":
     # Specify the absolute path to the folder and prefix here
-    ABSOLUTE_PATH = "C:\ABSOLUTE_PATH"
-    PREFIX = "character_walk"
+    ABSOLUTE_PATH = r"target"
+
+    PREFIX = "arena"
     rename_png_folder(ABSOLUTE_PATH, PREFIX)

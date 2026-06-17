@@ -240,8 +240,8 @@ def extract_objects(image_path, tolerance=245, min_area=20, padding=0, cleanup_t
 
 
 def main():
-    image_path = r"path\target.png"
-    tolerance = 235
+    image_path = r"target\target.png"
+    tolerance = 252
     min_area = 20
     padding = 0
     cleanup_tolerance = 70

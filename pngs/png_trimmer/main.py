@@ -42,5 +42,5 @@ def trim_png_folder(folder_path):
 
 if __name__ == "__main__":
     # Specify the absolute path of the folder containing PNGs here
-    ABSOLUTE_PATH = "C:\ABSOLUTE_PATH"
+    ABSOLUTE_PATH = r"target\png"
     trim_png_folder(ABSOLUTE_PATH)
