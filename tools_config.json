@@ -1,0 +1,207 @@
+[
+    {
+        "name":  "PNG Renamer",
+        "description":  "Renames all PNG images in a selected folder with a sequential prefix. Originals are kept, renamed copies go into a \u0027renamed\u0027 subfolder.",
+        "file_path":  "pngs/png_renamer/main.py",
+        "function":  "rename_png_folder",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "prefix",
+                           "label":  "File prefix",
+                           "type":  "text",
+                           "default":  "arena"
+                       }
+                   ]
+    },
+    {
+        "name":  "PNG Resizer",
+        "description":  "Resizes all PNG images in a folder to a target height while maintaining aspect ratio. Output saved to a \u0027resized\u0027 subfolder.",
+        "file_path":  "pngs/png_resizer/main.py",
+        "function":  "resize_png_folder",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "target_height",
+                           "label":  "Target height (px)",
+                           "type":  "int",
+                           "default":  128,
+                           "min":  1,
+                           "max":  99999
+                       }
+                   ]
+    },
+    {
+        "name":  "White Background Removal",
+        "description":  "Removes white backgrounds from PNG images using a flood-fill algorithm. Output saved to a \u0027white_background_removal\u0027 subfolder.",
+        "file_path":  "pngs/white_background_removal/main.py",
+        "function":  "remove_white_background_folder",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "white_threshold",
+                           "label":  "White threshold (0-255)",
+                           "type":  "int",
+                           "default":  245,
+                           "min":  0,
+                           "max":  255
+                       },
+                       {
+                           "name":  "edge_smoothing_threshold",
+                           "label":  "Edge smoothing threshold (0-255)",
+                           "type":  "int",
+                           "default":  145,
+                           "min":  0,
+                           "max":  255
+                       }
+                   ]
+    },
+    {
+        "name":  "PNG Trimmer",
+        "description":  "Trims fully transparent edges from all PNG images in a folder. Output saved to a \u0027trimmed\u0027 subfolder.",
+        "file_path":  "pngs/png_trimmer/main.py",
+        "function":  "trim_png_folder",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       }
+                   ]
+    },
+    {
+        "name":  "Perfect PNG Resizer",
+        "description":  "Resizes all PNG images to an exact width and height (stretches/compresses). Output saved to a \u0027resized\u0027 subfolder.",
+        "file_path":  "pngs/perfect_png_resizer/main.py",
+        "function":  "resize_png_folder",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "target_width",
+                           "label":  "Target width (px)",
+                           "type":  "int",
+                           "default":  72,
+                           "min":  1,
+                           "max":  99999
+                       },
+                       {
+                           "name":  "target_height",
+                           "label":  "Target height (px)",
+                           "type":  "int",
+                           "default":  94,
+                           "min":  1,
+                           "max":  99999
+                       }
+                   ]
+    },
+    {
+        "name":  "PNG Extraction",
+        "description":  "Extracts individual objects from a single PNG image (e.g. spritesheet with white background). Each object is saved as a separate PNG with transparent background.",
+        "file_path":  "pngs/png_extraction/main.py",
+        "function":  "extract_objects",
+        "params":  [
+                       {
+                           "name":  "image_path",
+                           "label":  "Image file",
+                           "type":  "file",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "tolerance",
+                           "label":  "Background tolerance (0-255)",
+                           "type":  "int",
+                           "default":  252,
+                           "min":  0,
+                           "max":  255
+                       },
+                       {
+                           "name":  "min_area",
+                           "label":  "Minimum object area (px)",
+                           "type":  "int",
+                           "default":  20,
+                           "min":  1,
+                           "max":  999999
+                       },
+                       {
+                           "name":  "padding",
+                           "label":  "Padding around objects (px)",
+                           "type":  "int",
+                           "default":  0,
+                           "min":  0,
+                           "max":  999
+                       },
+                       {
+                           "name":  "cleanup_tolerance",
+                           "label":  "Edge cleanup tolerance (0-255)",
+                           "type":  "int",
+                           "default":  70,
+                           "min":  0,
+                           "max":  255
+                       }
+                   ]
+    },
+    {
+        "name":  "PNG Tileset Creator",
+        "description":  "Combines uniformly-sized PNG tiles from a folder into a single tileset image with optional padding between tiles.",
+        "file_path":  "tilemaps/png_tileset_creator/main.py",
+        "function":  "create_tileset",
+        "params":  [
+                       {
+                           "name":  "folder_path",
+                           "label":  "Folder path",
+                           "type":  "folder",
+                           "default":  ""
+                       },
+                       {
+                           "name":  "tiles_per_row",
+                           "label":  "Tiles per row",
+                           "type":  "int_or_none",
+                           "default":  "",
+                           "auto":  true
+                       },
+                       {
+                           "name":  "padding",
+                           "label":  "Padding between tiles (px)",
+                           "type":  "int",
+                           "default":  3,
+                           "min":  0,
+                           "max":  999
+                       }
+                   ]
+    },
+    {
+        "function":  "resize_app_icons",
+        "params":  [
+                       {
+                           "label":  "Folder path",
+                           "default":  "",
+                           "name":  "folder_path",
+                           "type":  "folder"
+                       }
+                   ],
+        "description":  "Generates standard app icon sizes (36-192px) from the first PNG in a folder. Output saved to a \u0027resized\u0027 subfolder.",
+        "name":  "App Icon Resizer",
+        "file_path":  "pngs/png_resizer/app_icon_resizer.py"
+    }
+]

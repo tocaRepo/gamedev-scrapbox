@@ -55,5 +55,12 @@ def main():
         resize_png_folder(INPUT_FOLDER, size, OUTPUT_FOLDER)
 
 
+def resize_app_icons(folder_path):
+    """GUI-friendly wrapper: generates all standard app icon sizes from the first PNG in folder_path."""
+    output_folder = os.path.join(folder_path, "resized")
+    sizes = [36, 48, 57, 72, 76, 96, 114, 120, 144, 152, 167, 180, 192]
+    for size in sizes:
+        resize_png_folder(folder_path, size, output_folder)
+
 if __name__ == "__main__":
     main()
